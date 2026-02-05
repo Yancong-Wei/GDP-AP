@@ -1,0 +1,1 @@
+/home/aaa/miniconda3/envs/mm-grasp/bin/python /home/aaa/yancow/app_gp/scripts/list_envs.py
